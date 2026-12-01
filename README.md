@@ -22,6 +22,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔨 My recent Pull Requests
 
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(store-api): make the Store API schema valid OpenAPI 3.0 (6.6.x)](https://github.com/shopware/shopware/pull/23632) (today)
 - <img src="https://github.com/codiversegbr.png?size=32" width="16" height="16" alt="codiversegbr"> [codiversegbr/DtgsGoogleTagManagerSw6](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6) [Aggregate and memoize customer order statistics (6.3.x)](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6/pull/99) (1 week ago)
 - <img src="https://github.com/codiversegbr.png?size=32" width="16" height="16" alt="codiversegbr"> [codiversegbr/DtgsGoogleTagManagerSw6](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6) [Aggregate and memoize customer order statistics](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6/pull/98) (1 week ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [perf(administration): load address, sales channel and variant selects page by page](https://github.com/shopware/shopware/pull/23259) (1 week ago)
@@ -46,7 +47,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): keep newsletter recipients of other sales channels on customer profile changes](https://github.com/shopware/shopware/pull/22648) (3 weeks ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [perf(storefront): refresh the import map once per theme on extension changes](https://github.com/shopware/shopware/pull/22647) (3 weeks ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): reset sales channel theme loader between requests](https://github.com/shopware/shopware/pull/22646) (3 weeks ago)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [perf(storefront): dump the static theme config once per theme](https://github.com/shopware/shopware/pull/22645) (3 weeks ago)
 
 ![](https://komarev.com/ghpvc/?username=M-arcus&color=lightgray&style=flat&label=Visitors+since+2025-12-10)
 
