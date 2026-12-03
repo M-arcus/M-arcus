@@ -22,6 +22,10 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔨 My recent Pull Requests
 
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): load inherited to-many associations in partial reads of variants](https://github.com/shopware/shopware/pull/23759) (today)
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [perf(core): build the navigation tree in linear time](https://github.com/shopware/shopware/pull/23758) (today)
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [feat(core): allow ignoring own tables in dal:validate](https://github.com/shopware/shopware/pull/23757) (today)
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [test: remove ACCESSIBILITY_TWEAKS checks from acceptance specs](https://github.com/shopware/shopware/pull/23756) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): match twig context variables in TwigVariableParser](https://github.com/shopware/shopware/pull/23751) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): remove offcanvas history entry on close](https://github.com/shopware/shopware/pull/23750) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): use the bootstrap prefix variable in scss](https://github.com/shopware/shopware/pull/23749) (today)
@@ -43,10 +47,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): tighten personal data on account overview](https://github.com/shopware/shopware/pull/23729) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): remove form elements of cloned slides from tab order](https://github.com/shopware/shopware/pull/23728) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): accept twig 4 template parameter in SwInclude](https://github.com/shopware/shopware/pull/23727) (today)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [test: use orderExpandButton locator in product images spec](https://github.com/shopware/shopware/pull/23726) (today)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(checkout): report all addresses in the list-address total ](https://github.com/shopware/shopware/pull/23682) (1 day ago)
-- <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshTools](https://github.com/FriendsOfShopware/FroshTools) [test(twig): support the per-hierarchy template finder of Shopware trunk](https://github.com/FriendsOfShopware/FroshTools/pull/550) (1 day ago)
-- <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshTools](https://github.com/FriendsOfShopware/FroshTools) [fix(health): ignore only variant in variant-without-options check](https://github.com/FriendsOfShopware/FroshTools/pull/549) (1 day ago)
 
 ![](https://komarev.com/ghpvc/?username=M-arcus&color=lightgray&style=flat&label=Visitors+since+2025-12-10)
 
