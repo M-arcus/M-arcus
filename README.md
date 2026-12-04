@@ -4,6 +4,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔭 Latest releases I've contributed to
 
+- <img src="https://github.com/sitespeedio.png?size=32" width="16" height="16" alt="sitespeedio"> [sitespeedio/coach-core](https://github.com/sitespeedio/coach-core) ([v9.3.0](https://github.com/sitespeedio/coach-core/releases/tag/v9.3.0), today) - Core functionality for the Coach
 - <img src="https://github.com/OpenMage.png?size=32" width="16" height="16" alt="OpenMage"> [OpenMage/magento-lts](https://github.com/OpenMage/magento-lts) ([v20.18.6](https://github.com/OpenMage/magento-lts/releases/tag/v20.18.6), 1 day ago) - Official OpenMage LTS codebase | Migrate easily from Magento Community Edition in minutes! Download the source code for free or contribute to OpenMage LTS | Security vulnerability patches, bug fixes, performance improvements and more.
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware-cli](https://github.com/shopware/shopware-cli) ([0.22.1](https://github.com/shopware/shopware-cli/releases/tag/0.22.1), 2 days ago) - CLI for Shopware Account and Shopware 6
 - <img src="https://github.com/TomasVotruba.png?size=32" width="16" height="16" alt="TomasVotruba"> [TomasVotruba/entropy](https://github.com/TomasVotruba/entropy) ([0.4.40](https://github.com/TomasVotruba/entropy/releases/tag/0.4.40), 3 days ago) - Minimalistic PHP framework to build CLI apps, with zero-config DI and automated console commands
@@ -18,7 +19,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/tinect.png?size=32" width="16" height="16" alt="tinect"> [tinect/TinectRedirects](https://github.com/tinect/TinectRedirects) ([3.5.0](https://github.com/tinect/TinectRedirects/releases/tag/3.5.0), 1 month ago) - 301/302 redirect management plugin for Shopware 6 💙 Just if it would fail into NOT_FOUND
 - <img src="https://github.com/symplify.png?size=32" width="16" height="16" alt="symplify"> [symplify/vendor-patches](https://github.com/symplify/vendor-patches) ([12.2.0](https://github.com/symplify/vendor-patches/releases/tag/12.2.0), 2 months ago) - Patch your vendor files the easy way
 - <img src="https://github.com/FriendsOfCXML.png?size=32" width="16" height="16" alt="FriendsOfCXML"> [FriendsOfCXML/cxml-php](https://github.com/FriendsOfCXML/cxml-php) ([2.2.5](https://github.com/FriendsOfCXML/cxml-php/releases/tag/2.2.5), 2 months ago) - PHP Implementation of cXML Standard
-- <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshPlatformHtmlMinify](https://github.com/FriendsOfShopware/FroshPlatformHtmlMinify) ([2.4.0](https://github.com/FriendsOfShopware/FroshPlatformHtmlMinify/releases/tag/2.4.0), 5 months ago) - This plugin allows you to minify your HTML output.
 
 #### 🔨 My recent Pull Requests
 
