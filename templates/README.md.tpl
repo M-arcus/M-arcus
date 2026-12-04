@@ -3,12 +3,12 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 ![Marcus Müller's GitHub stats](./profile/stats.svg)
 
 #### 🔭 Latest releases I've contributed to
-{{range recentReleases 15}}
+{{range recentReleases 20}}
 - <img src="https://github.com/{{template "owner" .Name}}.png?size=32" width="16" height="16" alt="{{template "owner" .Name}}"> [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}) - {{.Description}}
 {{- end}}
 
 #### 🔨 My recent Pull Requests
-{{range recentPullRequests 25}}{{if not (contains .Repo.Name "M-arcus/")}}
+{{range recentPullRequests 20}}{{if not (contains .Repo.Name "M-arcus/")}}
 - <img src="https://github.com/{{template "owner" .Repo.Name}}.png?size=32" width="16" height="16" alt="{{template "owner" .Repo.Name}}"> [{{.Repo.Name}}]({{.Repo.URL}}) [{{.Title}}]({{.URL}}) ({{humanize .CreatedAt}})
 {{- end}}{{- end}}
 
