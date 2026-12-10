@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Marcus M&#252;ller&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Contributions: 17255, Total Commits  (last year) : 4154, Total PRs: 2635, Total PRs Merged: 2476, Merged PRs Percentage: 93.97, PRs Commented: 557, Contributed to (last year): 53, Contributed to (all time): 124</desc>
+        <desc id="descId">Total Contributions: 17256, Total Commits  (last year) : 4155, Total PRs: 2635, Total PRs Merged: 2477, Merged PRs Percentage: 94.00, PRs Commented: 557, Contributed to (last year): 53, Contributed to (all time): 124</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 68.35921728388797;
+        stroke-dashoffset: 68.35921612921838;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >93.97 %</text>
+      >94.00 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)"><a href="https://github.com/search?q=commenter%3AM-arcus+-author%3AM-arcus&amp;type=pullrequests">
