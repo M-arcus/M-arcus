@@ -26,6 +26,8 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔨 My recent Pull Requests
 
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): show the packaging unit next to the line item unit price](https://github.com/shopware/shopware/pull/24166) (today)
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): lay out product slider items in one row before the slider starts](https://github.com/shopware/shopware/pull/24165) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): format date custom field features for the shop language](https://github.com/shopware/shopware/pull/24159) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): do not assign copied products to cross-sellings](https://github.com/shopware/shopware/pull/24158) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(administration): insert a table with typed dimensions in the text editor](https://github.com/shopware/shopware/pull/24157) (today)
@@ -44,8 +46,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): send contact form mails from the shop with the inquirer as reply-to](https://github.com/shopware/shopware/pull/24143) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): keep the time in acl_role.updated_at when adding privileges in migrations](https://github.com/shopware/shopware/pull/24142) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): compile the offcanvas styles with a rem grid gutter](https://github.com/shopware/shopware/pull/24141) (today)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): apply the country postal code rules in the address modal](https://github.com/shopware/shopware/pull/24140) (today)
-- <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshTools](https://github.com/FriendsOfShopware/FroshTools) [feat(health): recommend a remote lock store](https://github.com/FriendsOfShopware/FroshTools/pull/562) (today)
 
 ![](https://komarev.com/ghpvc/?username=M-arcus&color=lightgray&style=flat&label=Visitors+since+2025-12-10)
 
