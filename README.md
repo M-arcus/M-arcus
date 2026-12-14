@@ -26,6 +26,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔨 My recent Pull Requests
 
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(elasticsearch): reindex instead of aborting when an analyzer is missing from the live index (backport: 6.6.x)](https://github.com/shopware/shopware/pull/24252) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): remove the unused TCPDF dependency (6.6.x)](https://github.com/shopware/shopware/pull/24182) (2 days ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): show the packaging unit next to the line item unit price](https://github.com/shopware/shopware/pull/24166) (3 days ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): lay out product slider items in one row before the slider starts](https://github.com/shopware/shopware/pull/24165) (3 days ago)
@@ -45,7 +46,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [docs(core): list the existing helpers in the migration guideline](https://github.com/shopware/shopware/pull/24145) (3 days ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(checkout): keep the original cart deliveries unchanged on recalculation](https://github.com/shopware/shopware/pull/24144) (3 days ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): send contact form mails from the shop with the inquirer as reply-to](https://github.com/shopware/shopware/pull/24143) (3 days ago)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): keep the time in acl_role.updated_at when adding privileges in migrations](https://github.com/shopware/shopware/pull/24142) (3 days ago)
 
 ![](https://komarev.com/ghpvc/?username=M-arcus&color=lightgray&style=flat&label=Visitors+since+2025-12-10)
 
