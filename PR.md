@@ -1,6 +1,6 @@
 # Inactive pull requests
 
-Open PRs by @M-arcus in public repositories without updates since 2026-11-17, most inactive first.
+Open PRs by @M-arcus in public repositories without updates since 2026-11-18, most inactive first.
 
 | Inactive | Last update | Repository | Pull request |
 | ---: | --- | --- | --- |
