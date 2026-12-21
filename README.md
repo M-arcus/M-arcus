@@ -26,6 +26,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔨 My recent Pull Requests
 
+- <img src="https://github.com/patrickhulce.png?size=32" width="16" height="16" alt="patrickhulce"> [patrickhulce/third-party-web](https://github.com/patrickhulce/third-party-web) [feat(entities): add consentmanager.net domains to Consent Manager CMP](https://github.com/patrickhulce/third-party-web/pull/272) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(administration): use a dark code editor theme in dark mode](https://github.com/shopware/shopware/pull/24445) (4 days ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [perf(core): run the cross-selling parent check on Elasticsearch](https://github.com/shopware/shopware/pull/24431) (4 days ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): format converted measurement values for the language of the sales channel](https://github.com/shopware/shopware/pull/24264) (1 week ago)
@@ -45,7 +46,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): do not assign copied products to cross-sellings](https://github.com/shopware/shopware/pull/24158) (1 week ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(administration): insert a table with typed dimensions in the text editor](https://github.com/shopware/shopware/pull/24157) (1 week ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): resolve SEO URLs of JSON-escaped placeholders](https://github.com/shopware/shopware/pull/24156) (1 week ago)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): run the forced test install without the plugins of the old database](https://github.com/shopware/shopware/pull/24155) (1 week ago)
 
 ![](https://komarev.com/ghpvc/?username=M-arcus&color=lightgray&style=flat&label=Visitors+since+2025-12-10)
 
