@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Marcus M&#252;ller&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Contributions: 17794, Total Commits  (last year) : 4503, Total PRs: 2694, Total PRs Merged: 2558, Merged PRs Percentage: 94.95, PRs Commented: 560, Contributed to (last year): 55, Contributed to (all time): 126</desc>
+        <desc id="descId">Total Contributions: 17795, Total Commits  (last year) : 4504, Total PRs: 2694, Total PRs Merged: 2558, Merged PRs Percentage: 94.95, PRs Commented: 560, Contributed to (last year): 55, Contributed to (all time): 126</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 68.217336563913;
+        stroke-dashoffset: 68.21733612516022;
       }
     }
   
