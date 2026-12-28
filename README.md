@@ -27,6 +27,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔨 My recent Pull Requests
 
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): translate nullable in extension API schemas to OpenAPI 3.1](https://github.com/shopware/shopware/pull/24733) (today)
 - <img src="https://github.com/boxblinkracer.png?size=32" width="16" height="16" alt="boxblinkracer"> [boxblinkracer/phpunuhi](https://github.com/boxblinkracer/phpunuhi) [Replace abandoned deeplcom/deepl-php with deepl/deepl-php](https://github.com/boxblinkracer/phpunuhi/pull/70) (1 week ago)
 - <img src="https://github.com/patrickhulce.png?size=32" width="16" height="16" alt="patrickhulce"> [patrickhulce/third-party-web](https://github.com/patrickhulce/third-party-web) [feat(entities): add consentmanager.net domains to Consent Manager CMP](https://github.com/patrickhulce/third-party-web/pull/272) (1 week ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(administration): use a dark code editor theme in dark mode](https://github.com/shopware/shopware/pull/24445) (1 week ago)
@@ -46,7 +47,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): lay out product slider items in one row before the slider starts](https://github.com/shopware/shopware/pull/24165) (2 weeks ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): format date custom field features for the shop language](https://github.com/shopware/shopware/pull/24159) (2 weeks ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): do not assign copied products to cross-sellings](https://github.com/shopware/shopware/pull/24158) (2 weeks ago)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(administration): insert a table with typed dimensions in the text editor](https://github.com/shopware/shopware/pull/24157) (2 weeks ago)
 
 ![](https://komarev.com/ghpvc/?username=M-arcus&color=lightgray&style=flat&label=Visitors+since+2025-12-10)
 
