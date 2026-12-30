@@ -4,6 +4,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔭 Latest releases I've contributed to
 
+- <img src="https://github.com/codiversegbr.png?size=32" width="16" height="16" alt="codiversegbr"> [codiversegbr/DtgsGoogleTagManagerSw6](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6) ([v6.4.14](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6/releases/tag/v6.4.14), today) - Shopware 6 Plugin to integrate Google Tag Manager in your online shop. Includes a rich datalayer, Google Remarketing, GA4 and more.
 - <img src="https://github.com/sitespeedio.png?size=32" width="16" height="16" alt="sitespeedio"> [sitespeedio/coach-core](https://github.com/sitespeedio/coach-core) ([v9.7.2](https://github.com/sitespeedio/coach-core/releases/tag/v9.7.2), today) - Core functionality for the Coach
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshMjml](https://github.com/FriendsOfShopware/FroshMjml) ([1.1.2](https://github.com/FriendsOfShopware/FroshMjml/releases/tag/1.1.2), 2 days ago) - MJML Email Templates for Shopware 6 – WYSIWYG editor with drag-and-drop, reusable components, and automatic MJML-to-HTML compilation
 - <img src="https://github.com/TomasVotruba.png?size=32" width="16" height="16" alt="TomasVotruba"> [TomasVotruba/entropy](https://github.com/TomasVotruba/entropy) ([0.4.44](https://github.com/TomasVotruba/entropy/releases/tag/0.4.44), 3 days ago) - Minimalistic PHP framework to build CLI apps, with zero-config DI and automated console commands
@@ -23,7 +24,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshPlatformHtmlMinify](https://github.com/FriendsOfShopware/FroshPlatformHtmlMinify) ([2.4.0](https://github.com/FriendsOfShopware/FroshPlatformHtmlMinify/releases/tag/2.4.0), 6 months ago) - This plugin allows you to minify your HTML output.
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshFlowBuilderInsights](https://github.com/FriendsOfShopware/FroshFlowBuilderInsights) ([1.0.0](https://github.com/FriendsOfShopware/FroshFlowBuilderInsights/releases/tag/1.0.0), 7 months ago) - 
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshPlatformTemplateMail](https://github.com/FriendsOfShopware/FroshPlatformTemplateMail) ([4.0.0](https://github.com/FriendsOfShopware/FroshPlatformTemplateMail/releases/tag/4.0.0), 11 months ago) - This plugin allows you to use twig mails in Shopware 6.
-- <img src="https://github.com/aymyo.png?size=32" width="16" height="16" alt="aymyo"> [aymyo/antigram-extension](https://github.com/aymyo/antigram-extension) ([v2.1.0](https://github.com/aymyo/antigram-extension/releases/tag/v2.1.0), 2 years ago) - 📵 A browser extension toolset to fight back Instagram's addictive features.
 
 #### 🔨 My recent Pull Requests
 
