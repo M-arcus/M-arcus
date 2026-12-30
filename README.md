@@ -4,7 +4,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔭 Latest releases I've contributed to
 
-- <img src="https://github.com/sitespeedio.png?size=32" width="16" height="16" alt="sitespeedio"> [sitespeedio/coach-core](https://github.com/sitespeedio/coach-core) ([v9.7.1](https://github.com/sitespeedio/coach-core/releases/tag/v9.7.1), today) - Core functionality for the Coach
+- <img src="https://github.com/sitespeedio.png?size=32" width="16" height="16" alt="sitespeedio"> [sitespeedio/coach-core](https://github.com/sitespeedio/coach-core) ([v9.7.2](https://github.com/sitespeedio/coach-core/releases/tag/v9.7.2), today) - Core functionality for the Coach
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshMjml](https://github.com/FriendsOfShopware/FroshMjml) ([1.1.2](https://github.com/FriendsOfShopware/FroshMjml/releases/tag/1.1.2), 2 days ago) - MJML Email Templates for Shopware 6 – WYSIWYG editor with drag-and-drop, reusable components, and automatic MJML-to-HTML compilation
 - <img src="https://github.com/TomasVotruba.png?size=32" width="16" height="16" alt="TomasVotruba"> [TomasVotruba/entropy](https://github.com/TomasVotruba/entropy) ([0.4.44](https://github.com/TomasVotruba/entropy/releases/tag/0.4.44), 3 days ago) - Minimalistic PHP framework to build CLI apps, with zero-config DI and automated console commands
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/shopmon](https://github.com/FriendsOfShopware/shopmon) ([1.0.29](https://github.com/FriendsOfShopware/shopmon/releases/tag/1.0.29), 1 week ago) - Shopware Shop Monitoring
