@@ -27,6 +27,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔨 My recent Pull Requests
 
+- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): ignore case when matching product numbers and other keys](https://github.com/shopware/shopware/pull/24815) (today)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): keep active rules in ESI fragments of error pages](https://github.com/shopware/shopware/pull/24738) (2 days ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): translate nullable in extension API schemas to OpenAPI 3.1](https://github.com/shopware/shopware/pull/24733) (2 days ago)
 - <img src="https://github.com/boxblinkracer.png?size=32" width="16" height="16" alt="boxblinkracer"> [boxblinkracer/phpunuhi](https://github.com/boxblinkracer/phpunuhi) [Replace abandoned deeplcom/deepl-php with deepl/deepl-php](https://github.com/boxblinkracer/phpunuhi/pull/70) (1 week ago)
@@ -46,7 +47,6 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(core): remove the unused TCPDF dependency (6.6.x)](https://github.com/shopware/shopware/pull/24182) (2 weeks ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): show the packaging unit next to the line item unit price](https://github.com/shopware/shopware/pull/24166) (2 weeks ago)
 - <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): lay out product slider items in one row before the slider starts](https://github.com/shopware/shopware/pull/24165) (2 weeks ago)
-- <img src="https://github.com/shopware.png?size=32" width="16" height="16" alt="shopware"> [shopware/shopware](https://github.com/shopware/shopware) [fix(storefront): format date custom field features for the shop language](https://github.com/shopware/shopware/pull/24159) (2 weeks ago)
 
 ![](https://komarev.com/ghpvc/?username=M-arcus&color=lightgray&style=flat&label=Visitors+since+2025-12-10)
 
