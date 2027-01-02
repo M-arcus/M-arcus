@@ -4,7 +4,7 @@ Hello, I am Marcus Müller, Senior Software Engineer with over 10 years of exper
 
 #### 🔭 Latest releases I've contributed to
 
-- <img src="https://github.com/sitespeedio.png?size=32" width="16" height="16" alt="sitespeedio"> [sitespeedio/coach-core](https://github.com/sitespeedio/coach-core) ([v9.9.0](https://github.com/sitespeedio/coach-core/releases/tag/v9.9.0), 1 day ago) - Core functionality for the Coach
+- <img src="https://github.com/sitespeedio.png?size=32" width="16" height="16" alt="sitespeedio"> [sitespeedio/coach-core](https://github.com/sitespeedio/coach-core) ([v9.10.0](https://github.com/sitespeedio/coach-core/releases/tag/v9.10.0), today) - Core functionality for the Coach
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/FroshTools](https://github.com/FriendsOfShopware/FroshTools) ([3.19.1](https://github.com/FriendsOfShopware/FroshTools/releases/tag/3.19.1), 2 days ago) - A collection of useful tools for Shopware 6
 - <img src="https://github.com/FriendsOfShopware.png?size=32" width="16" height="16" alt="FriendsOfShopware"> [FriendsOfShopware/shopmon](https://github.com/FriendsOfShopware/shopmon) ([1.1.0](https://github.com/FriendsOfShopware/shopmon/releases/tag/1.1.0), 2 days ago) - Shopware Shop Monitoring
 - <img src="https://github.com/codiversegbr.png?size=32" width="16" height="16" alt="codiversegbr"> [codiversegbr/DtgsGoogleTagManagerSw6](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6) ([v6.4.14](https://github.com/codiversegbr/DtgsGoogleTagManagerSw6/releases/tag/v6.4.14), 3 days ago) - Shopware 6 Plugin to integrate Google Tag Manager in your online shop. Includes a rich datalayer, Google Remarketing, GA4 and more.
